@@ -19,7 +19,7 @@ Track:  A subset of a Schedule.  For example, "Middle Eastern" track under the
 their schedule.  "Track coordinators" manage the schedulable items under their
 track by assigning locations and times for instances.
 
-<<<this all needs work of course>>>
+*this all needs work*
 
 ## Schema
 
